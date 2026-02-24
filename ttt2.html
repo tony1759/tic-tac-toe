@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Toe - Part 2</title>
+    <style>
+        .square {
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            margin: 5px;
+            display: inline-block;
+            font-size: 60px;
+            text-align: center;
+            line-height: 100px;
+            vertical-align: top;
+        }
+
+        .square:hover {
+            background-color: lightgray;
+        }
+
+        #board {
+            width: 340px;
+        }
+
+        #turnDisplay {
+            border: 1px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+            width: 318px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        #winDisplay {
+            border: 1px solid black;
+            padding: 10px;
+            margin-top: 10px;
+            width: 318px;
+            text-align: center;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tic Tac Toe</h1>
+
+    <div id="turnDisplay">X's Turn</div>
+
+    <div id="board">
+        <script>
+            const NUM_SQUARES = 9;
+            for (i=0; i<NUM_SQUARES; i++)
+            {
+                id = "sq"+i;
+                document.write( "<div class='square' id='" + id + "'></div>" );
+            }
+        </script>
+    </div>
+
+    <div id="winDisplay">&nbsp;</div>
+
+    <script>
+        // Place X in row 1, column 3 (sq2) and O in row 2, column 1 (sq3)
+        document.getElementById("sq2").innerText = "X";
+        document.getElementById("sq3").innerText = "O";
+    </script>
+
+</body>
+</html>
